@@ -1,0 +1,8 @@
+Welcome to the Snapmaker-Information-Pool wiki!
+
+Dear all,
+
+this pages contains mostly configurations which are currently used and collected by differented sources in the internet.
+Hopefully, this makes your life easier and you can share your knowledge also to increase synergy.
+
+timeJunky
