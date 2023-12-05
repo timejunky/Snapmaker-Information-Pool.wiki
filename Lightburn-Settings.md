@@ -27,11 +27,18 @@ Uncomment corresponding your modules and type YOUR OWN Z Value after calibration
 
 **Warning:** Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
 
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
+As a result, the activation of the laser offset is recommended for 10W/40W.
+## Simulation Time
+
+Currently, I use this after reading specifications and data from the firmware code. 
+
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/5dc7fea0-662f-4bc4-a28f-7918564adccf)
 
 
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
-As a result, the activation of the laser offset is recommended for 10W/40W.
+Alternatively to test and to compare
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/8db631b8-e0b5-45f2-b9ea-c23ae6a281ab)
+
 
 # Device Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
