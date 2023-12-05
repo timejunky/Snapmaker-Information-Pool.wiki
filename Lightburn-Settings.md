@@ -38,4 +38,8 @@ Warning: Taking over the Z value without verification may lead to harm seriosly 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/5dc7fea0-662f-4bc4-a28f-7918564adccf)
 
 
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
+As a result, the activation of the laser offset is recommended for 10W/40W.
+
+
 
