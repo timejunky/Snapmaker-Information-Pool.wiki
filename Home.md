@@ -8,4 +8,9 @@ Hopefully, this makes your life easier and you can share your knowledge also to 
 timeJunky
 
 
-PS: I’m not liable for any damage to your machine, material, fire, or loss of sanity.
+PS:
+
+I’m not liable for any damage to your machine, material, fire, or loss of sanity.
+
+Any donation are appreciated!
+https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
