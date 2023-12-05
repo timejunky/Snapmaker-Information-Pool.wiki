@@ -16,10 +16,12 @@ There are many guides in the internet. As a result, this is only a synopsis.
 
 Choose yourself, which one you want. The difference is currently the option "inline". Search for "inline laser SnapMaker LightBurn" for a good decision.
 
-# Device Settings SnapMaker
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/602320a4-efab-4a4e-afbe-dca343d2cf1a)
+# Device Settings SnapMaker 10W/40W
 
-# Device Settings Marlin
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
+
+
+# Device Settings Marlin 40W
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
 
 #General Settings
