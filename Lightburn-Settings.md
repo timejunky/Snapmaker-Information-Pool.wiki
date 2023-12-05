@@ -44,7 +44,7 @@ As a result, the activation of the laser offset is recommended for 10W/40W.
 
 # Material Libraries
 
-@see rGit epository
-
+See most recent updates in the repository.
+https://github.com/timejunky/Snapmaker-Information-Pool
 
 
