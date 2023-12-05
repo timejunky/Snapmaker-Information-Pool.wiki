@@ -9,6 +9,7 @@ It is required to define an own device for each LaserModul as the starting value
 
 There are many guides in the internet. As a result, this is only a synopsis.
 
+**Note:** Highlighted options are highly recommended. Whereas others like "Optimize Z moves" or "Auto-home on start-up" are up to you!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b4b21237-4c48-4023-a37b-b485dea5c34c)
 
