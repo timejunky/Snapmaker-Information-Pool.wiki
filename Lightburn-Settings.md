@@ -17,15 +17,6 @@ There are many guides in the internet. As a result, this is only a synopsis.
 
 Choose yourself, which one you want. The difference is currently the option "inline". Search for "inline laser SnapMaker LightBurn" for a good decision.
 
-# Device Settings SnapMaker 10W/40W
-
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
-
-
-# Device Settings Marlin 40W
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
-
-# General Settings
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/be77bbf7-3b28-4af5-8fb9-b37b3c720e7f)
 
@@ -41,6 +32,19 @@ Uncomment corresponding your modules and type YOUR OWN Z Value after calibration
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
 As a result, the activation of the laser offset is recommended for 10W/40W.
+
+
+# Device Settings SnapMaker 10W/40W
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
+
+
+# Device Settings Marlin 40W
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
+
+# Material Libraries
+
+@see rGit epository
 
 
 
