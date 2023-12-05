@@ -6,3 +6,6 @@ this pages contains mostly configurations which are currently used and collected
 Hopefully, this makes your life easier and you can share your knowledge also to increase synergy.
 
 timeJunky
+
+
+PS: I’m not liable for any damage to your machine, material, fire, or loss of sanity.
