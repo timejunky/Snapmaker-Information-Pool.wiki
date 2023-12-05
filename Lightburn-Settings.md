@@ -1,0 +1,38 @@
+******Please be aware that this is not an official guide! Therefore, it is your own risc to follow this guide!!! ******
+
+# General Information
+
+There are different ways to use the SnapMaker on Lightburn.
+
+For the device setup you can use the Snapmaker 2.0. Both configuration requires an USB cable.
+It is required to define an own device for each LaserModul as the starting value for the Z is different depending on your printer.
+
+There are many guides in the internet. As a result, this is only a synopsis.
+
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b4b21237-4c48-4023-a37b-b485dea5c34c)
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/f24a452b-9a37-44dc-9088-007f29ba08ac)
+
+Choose yourself, which one you want. The difference is currently the option "inline". Search for "inline laser SnapMaker LightBurn" for a good decision.
+
+# Device Settings SnapMaker
+
+# Device Settings Marlin
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
+
+#General Settings
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/be77bbf7-3b28-4af5-8fb9-b37b3c720e7f)
+
+See most recent updates in the repository.
+https://github.com/timejunky/Snapmaker-Information-Pool
+
+Uncomment corresponding your modules and type YOUR OWN Z Value after calibration!
+
+Warning: Taking over the Z value without verification may lead to harm seriosly your rails or yor bed!!!
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/5dc7fea0-662f-4bc4-a28f-7918564adccf)
+
+
+
