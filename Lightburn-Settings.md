@@ -33,7 +33,7 @@ https://github.com/timejunky/Snapmaker-Information-Pool
 
 Uncomment corresponding your modules and type YOUR OWN Z Value after calibration!
 
-Warning: Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
+**Warning:** Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/5dc7fea0-662f-4bc4-a28f-7918564adccf)
 
