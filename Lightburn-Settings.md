@@ -24,7 +24,7 @@ Choose yourself, which one you want. The difference is currently the option "inl
 # Device Settings Marlin 40W
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
 
-#General Settings
+# General Settings
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/be77bbf7-3b28-4af5-8fb9-b37b3c720e7f)
 
