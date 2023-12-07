@@ -28,17 +28,17 @@ Uncomment corresponding your modules and type YOUR OWN Z Value after calibration
 **Warning:** Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
-As a result, the activation of the laser offset is recommended for 10W/40W.
+As a result, the activation of the laser offset is recommended for 20W/40W.
+
 ## Simulation Time
 
 Currently, I use this after reading specifications and data from the firmware code. 
 
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/5dc7fea0-662f-4bc4-a28f-7918564adccf)
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/ee64388a-c1f5-46c0-8b98-c119f95394fa)
+The only hint which I got from SnapMaker is:
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/de73098b-0262-40ed-98b9-f3a94626ac7c)
 
-
-Alternatively to test and to compare
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/8db631b8-e0b5-45f2-b9ea-c23ae6a281ab)
-
+Anyway, the time is still too different.
 
 # Device Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
@@ -50,7 +50,6 @@ The offset needs to be set:
 # Device Settings SnapMaker 40W
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
-
 
 # Device Settings Marlin 40W
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
