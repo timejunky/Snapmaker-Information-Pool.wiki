@@ -36,6 +36,7 @@ Currently, I use this after reading specifications and data from the firmware co
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/ee64388a-c1f5-46c0-8b98-c119f95394fa)
 
+
 The only hint which I got from SnapMaker is:
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/de73098b-0262-40ed-98b9-f3a94626ac7c)
