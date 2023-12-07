@@ -35,10 +35,12 @@ As a result, the activation of the laser offset is recommended for 20W/40W.
 Currently, I use this after reading specifications and data from the firmware code. 
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/ee64388a-c1f5-46c0-8b98-c119f95394fa)
+
 The only hint which I got from SnapMaker is:
+
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/de73098b-0262-40ed-98b9-f3a94626ac7c)
 
-Anyway, the time is still too different.
+Anyway, the time is still very different.
 
 # Device Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
