@@ -13,13 +13,18 @@
 `M9`
 
 # Half Diode Mode
-`; 20W/40W toolhead
-; SM 2.0 only
-; M1010 ???
-; 20W/40W toolhead
-; Artisan and Ray only
-; M2000 L23 P0 
-`
+`; 20W/40W toolhead`
+
+`; SM 2.0 only`
+
+`; M1010 ???`
+
+`; 20W/40W toolhead`
+
+`; Artisan and Ray only`
+
+`; M2000 L23 P0 `
+
 
 # FULL Diode Mode
 `; 20W/40W toolhead`
