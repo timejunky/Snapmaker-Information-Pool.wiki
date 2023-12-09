@@ -28,7 +28,9 @@
 
 # FULL Diode Mode
 `; 20W/40W toolhead`
+
 `; Artisan and Ray`
+
 `;M2000 L23 P1`
 
 # Reboot the machine
