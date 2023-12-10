@@ -1,0 +1,31 @@
+# General
+Have a look in Luban at first.
+
+# Materials not to laser!!!
+Very important!
+https://cpl.org/wp-content/uploads/NEVER-CUT-THESE-MATERIALS.pdf
+https://www.justlaser.com/en/blog/materials-that-cannot-be-processed-with-a-laser/
+
+**Warning:** Never laser if you are not on side!
+
+# The Definitive Guide to Laser Engraving and Cutting with the 10W High Power Laser Module
+https://support.snapmaker.com/hc/en-us/articles/8072478934935-The-Definitive-Guide-to-Laser-Engraving-and-Cutting-with-the-10W-High-Power-Laser-Module-
+
+# 20/40W Laser
+https://wiki.snapmaker.com/en/Snapmaker_2/manual/recommended_parameters
+
+# LightBurn Library
+
+https://github.com/timejunky/Snapmaker-Information-Pool/tree/main/SnapMaker-2.0/LightBurn/Libraries/Materials
+
+This took me a while to collect and also to merge with other information.
+Any donation are appreciated!
+https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
+
+A donation would be also if you provide your own library for Snapmaker 2.0 or Ray to me for merging.
+
+# Material List
+https://support.snapmaker.com/hc/en-us/articles/4417392416919-3-Material-Library
+
+# The Definitive Guide to Laser Engraving and Cutting with the 200mW and 1600mW Laser Module
+https://support.snapmaker.com/hc/en-us/articles/360019025954-The-Definitive-Guide-to-Laser-Engraving-and-Cutting-with-the-200mW-and-1600mW-Laser-Module
