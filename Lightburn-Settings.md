@@ -1,5 +1,8 @@
 ******Please be aware that this is not an official guide! Therefore, it is your own risc to follow this guide!!! ******
 
+Any donation are appreciated!
+https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
+
 # General Information
 
 There are different ways to use the SnapMaker on Lightburn.
