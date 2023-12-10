@@ -62,7 +62,9 @@ The offset needs to be set:
 
 # Material Libraries
 
-See most recent updates in the repository.
+https://github.com/timejunky/Snapmaker-Information-Pool/wiki/Material-Lists-and-Libraries
+
+See for most recent updates in the repository.
 https://github.com/timejunky/Snapmaker-Information-Pool
 
 
