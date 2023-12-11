@@ -22,17 +22,17 @@
 
 ## Examples
 
-; Flame sensor off
-M2002 T5 P4100
+`; Flame sensor off`
+`M2002 T5 P4100`
 
-; Flame sensor minimum sensitivity
-2002 T5 P0
+`; Flame sensor minimum sensitivity`
+`2002 T5 P0`
 
-; Flame sensor medium sensitivity
-2002 T5 P2048
+`; Flame sensor medium sensitivity`
+`2002 T5 P2048`
 
-; Flame sensor maximum sensitivity
-2002 T5 P4095
+`; Flame sensor maximum sensitivity`
+`2002 T5 P4095`
 
 
 # Power Mode: Half Diode Mode
