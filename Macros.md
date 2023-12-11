@@ -20,22 +20,29 @@
 > M2002 T5 PXX
 > The parameter carried after P, if the value is in the range of 0-4095, the larger the value, the more sensitive it is. To disable the flame detector, enter a value greater than 4095, such as 4096.
 
-## Examples
+**Examples for the flame detector**
 
 `; Flame sensor off`
 `M2002 T5 P4100`
 
+
 `; Flame sensor minimum sensitivity`
+
 `2002 T5 P0`
 
+
 `; Flame sensor medium sensitivity`
+
 `2002 T5 P2048`
 
+
 `; Flame sensor maximum sensitivity`
+
 `2002 T5 P4095`
 
 
 # Power Mode: Half Diode Mode
+
 `; 40W toolhead only`
 
 `M2000 L23 P0 `
