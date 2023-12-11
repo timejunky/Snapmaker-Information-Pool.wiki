@@ -5,23 +5,28 @@ https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
 
 
 ***
-**Note**: If you go for Ray, then follow this link for an official guide
-1. https://wiki.snapmaker.com/general/manual/use_ray_with_lightburn_guide?fbclid=IwAR3MMohOytgnV6zOvix4r5f9FWZhqKA86wKsu3vbpsU9sBRXwgp6j4JdN7o
-2. https://www.youtube.com/watch?v=v3RDzOrlCTM&t=317s
+**Note**:
+> If you go for Ray, then follow this link for an official guide
+> 1. https://wiki.snapmaker.com/general/manual/use_ray_with_lightburn_guide?fbclid=IwAR3MMohOytgnV6zOvix4r5f9FWZhqKA86wKsu3vbpsU9sBRXwgp6j4JdN7o
+> 2. https://www.youtube.com/watch?v=v3RDzOrlCTM&t=317s
 ***
 
-Continues reading, if you use a Snapmaker 2.0!
+Continues reading, if you use a SnapMaker 2.0!
 
 # General Information
 
 There are different ways to use the SnapMaker on Lightburn.
 
-For the device setup you can use the Snapmaker 2.0. Both configuration requires an USB cable.
-It is required to define an own device for each LaserModul as the starting value for the Z is different depending on your printer.
+For the device setup you can use the Snapmaker 2.0. or the Marlin definition.
+Both configuration requires an USB cable.
+
+**Hint:**
+> An ethernet to USB adapter can help to manage the distance. But it is highly risky to run the laser without being present.
+> Especially, the air assist is increasing the probability of flames!
+
+It is required to define an own device for each Laser Module as the starting value for the Z is different depending on your printer.
 
 There are many guides in the internet. As a result, this is only a synopsis.
-
-**Note:** Highlighted options are highly recommended. Whereas others like "Optimize Z moves" or "Auto-home on start-up" are up to you!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b4b21237-4c48-4023-a37b-b485dea5c34c)
 
@@ -37,7 +42,8 @@ https://github.com/timejunky/Snapmaker-Information-Pool
 
 Uncomment corresponding your modules and type YOUR OWN Z Value after calibration!
 
-**Warning:** Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
+**Warning:**
+> Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
 As a result, the activation of the laser offset is recommended for 20W/40W.
@@ -63,6 +69,9 @@ The offset needs to be set:
 20W：X0 Y15.1
 
 # Device Settings SnapMaker 40W
+
+**Note:**
+> Highlighted options are highly recommended. Whereas others like "Optimize Z moves" or "Auto-home on start-up" are up to you!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
 
