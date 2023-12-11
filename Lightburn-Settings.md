@@ -3,6 +3,13 @@
 Any donation are appreciated!
 https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
 
+
+***
+Note: If you go for Ray, then follow this link https://wiki.snapmaker.com/general/manual/use_ray_with_lightburn_guide?fbclid=IwAR3MMohOytgnV6zOvix4r5f9FWZhqKA86wKsu3vbpsU9sBRXwgp6j4JdN7o
+***
+
+Continues reading, if you use a Snapmaker 2.0!
+
 # General Information
 
 There are different ways to use the SnapMaker on Lightburn.
