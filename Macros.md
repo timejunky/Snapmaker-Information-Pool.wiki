@@ -23,6 +23,7 @@
 **Examples for the flame detector**
 
 `; Flame sensor off`
+
 `M2002 T5 P4100`
 
 
