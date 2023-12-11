@@ -5,7 +5,9 @@ https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
 
 
 ***
-Note: If you go for Ray, then follow this link https://wiki.snapmaker.com/general/manual/use_ray_with_lightburn_guide?fbclid=IwAR3MMohOytgnV6zOvix4r5f9FWZhqKA86wKsu3vbpsU9sBRXwgp6j4JdN7o
+**Note**: If you go for Ray, then follow this link for an official guide
+1. https://wiki.snapmaker.com/general/manual/use_ray_with_lightburn_guide?fbclid=IwAR3MMohOytgnV6zOvix4r5f9FWZhqKA86wKsu3vbpsU9sBRXwgp6j4JdN7o
+2. https://www.youtube.com/watch?v=v3RDzOrlCTM&t=317s
 ***
 
 Continues reading, if you use a Snapmaker 2.0!
