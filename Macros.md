@@ -25,12 +25,12 @@ Thanks for the information goes to Zoe L. from SnapMaker!
 # Power Mode: Half Diode Mode
 `; 40W toolhead only`
 
-`; M2000 L23 P0 `
+`M2000 L23 P0 `
 
 # Power Mode: FULL Diode Mode
 `; 40W toolhead only`
 
-`;M2000 L23 P1`
+`M2000 L23 P1`
 
 # Reboot the machine
 `M1999`
