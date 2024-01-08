@@ -15,18 +15,24 @@ Continues reading, if you use a SnapMaker 2.0!
 
 # General Information
 
-There are different ways to use the SnapMaker on Lightburn.
+The following information are a collection, update and extension at my own (author: timeJunky) which I use for my machine. 
 
-For the device setup you can use the Snapmaker 2.0. or the Marlin definition.
+First of all, you have to distinguish between gCode and Macros. There is also a starting gCode **StartCode** and an ending gCode **EndCode**. Both must be set in the device settings after **defining a device**. 
+Furthermore, macros can be defined to de-/activate and/or control with snippeds of gCode. Keep the difference in mind!
+
+However, there are different ways to use the SnapMaker on Lightburn.
+
+For the **device setup** you can use the Snapmaker 2.0. or the Marlin definition.
 Both configuration requires an USB cable.
 
 **Hint:**
 > An ethernet to USB adapter can help to manage the distance. But it is highly risky to run the laser without being present.
 > Especially, the air assist is increasing the probability of flames!
 
-It is required to define an own device for each Laser Module as the starting value for the Z is different depending on your printer.
+Initially, it is required to define an own device for each Laser Module as the starting value for the Z is different depending on your printer.
+This Z value is defined in the **StartCode**
 
-There are many guides in the internet. As a result, this is only a synopsis.
+There are many guides in the internet. As a result, this is only a synopsis of my way!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b4b21237-4c48-4023-a37b-b485dea5c34c)
 
