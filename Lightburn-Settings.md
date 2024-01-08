@@ -67,21 +67,27 @@ The only hint which I got from SnapMaker is:
 
 Anyway, the time is still very different.
 
-# Device Settings SnapMaker 10W
+# Modul Specific Settings
+
+The mentioned offset is specific to the used laser modul
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/c117dd97-cc32-4c23-a126-84bd948e1dbe)
+You have to put correct offset values into the **circled green area**. It is not defined by any gCode and must be set there on demand!!!!
+
+## Device Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
 
-# Device Settings SnapMaker 20W
+## Device Settings SnapMaker 20W
 The offset needs to be set:
 20W：X0 Y15.1
 
-# Device Settings SnapMaker 40W
+## Device Settings SnapMaker 40W
 
 **Note:**
 > Highlighted options are highly recommended. Whereas others like "Optimize Z moves" or "Auto-home on start-up" are up to you!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
 
-# Device Settings Marlin 40W
+## Device Settings Marlin 40W
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
 
 # Material Libraries
