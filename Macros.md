@@ -29,12 +29,12 @@
 
 `; Flame sensor minimum sensitivity`
 
-`2002 T5 P0`
+`M2002 T5 P0`
 
 
 `; Flame sensor medium sensitivity`
 
-`2002 T5 P2048`
+`M2002 T5 P2048`
 
 
 `; Flame sensor maximum sensitivity`
