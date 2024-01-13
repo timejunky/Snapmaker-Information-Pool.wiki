@@ -14,6 +14,10 @@ https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
 Continues reading, if you use a SnapMaker 2.0!
 
 # General Information
+> There is a new guide from SnapMaker itself. It is up to you which guide you want to follow.
+https://wiki.snapmaker.com/en/general/manual/use_ray_with_lightburn_guide?
+
+
 
 The following information are a collection, update and extension at my own (author: timeJunky) which I use for my machine. 
 
