@@ -36,7 +36,13 @@ Both configuration requires an USB cable.
 Initially, it is required to define an own device for each Laser Module as the starting value for the Z is different depending on your printer.
 This Z value is defined in the **StartCode**
 
-There are many guides in the internet. As a result, this is only a synopsis of my way!
+There are many guides in the internet.
+e.g. use this guide for your z-value https://wiki.snapmaker.com/general/manual/adjust_laser_height_using_lightburn
+In the end of the calibration you will have a z value on the left of your SnapMaker 2.0`s display and 0 on the right.
+
+If you have done this steps already, and your module is somehow fixed in the high, you can directly read the z value by stepping down to 0 of the right z  value.
+
+As a result, this guide is only a synopsis of my way!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b4b21237-4c48-4023-a37b-b485dea5c34c)
 
