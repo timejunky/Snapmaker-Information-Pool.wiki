@@ -12,7 +12,10 @@ https://www.justlaser.com/en/blog/materials-that-cannot-be-processed-with-a-lase
 https://support.snapmaker.com/hc/en-us/articles/8072478934935-The-Definitive-Guide-to-Laser-Engraving-and-Cutting-with-the-10W-High-Power-Laser-Module-
 
 # 20/40W Laser
-https://wiki.snapmaker.com/en/Snapmaker_2/manual/recommended_parameters
+## Snapmaker 2.0
+https://wiki.snapmaker.com/en/Snapmaker_2/manual/recommended_parameters_for_20w_and_40w_laser_modules
+## Artisan
+https://wiki.snapmaker.com/en/snapmaker_artisan/manual/recommended_parameters_for_20w_and_40w_laser_modules
 
 # LightBurn Library
 
