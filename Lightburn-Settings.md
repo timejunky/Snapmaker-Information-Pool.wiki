@@ -14,7 +14,11 @@ https://paypal.me/3dJunky?country.x=LU&locale.x=en_US
 Continues reading, if you use a SnapMaker 2.0!
 
 # General Information
-> There is a new guide from SnapMaker itself. It is up to you which guide you want to follow.
+
+Install guide for the 40W module is here https://wiki.snapmaker.com/en/Snapmaker_2/manual/install_20w_40w_laser_on_350_models 
+
+
+> There is a new LightBurn guide from SnapMaker itself. It is up to you which guide you want to follow.
 https://wiki.snapmaker.com/en/general/manual/use_ray_with_lightburn_guide?
 
 
