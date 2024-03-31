@@ -65,8 +65,27 @@ Uncomment corresponding your modules and type YOUR OWN Z Value after calibration
 **Warning:**
 > Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
 
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
-As a result, the activation of the laser offset is recommended for 20W/40W.
+## Required changes on StartCode
+
+### Z Values
+See above.
+
+### XY Values
+As mentioned previously, you are urge to adapt the StartCode. Z Value for instance is depending on how you have mount your laser module and also on the type of your module (10W, 40W, ...).
+
+Besides that you have to adapt X and Y corresponding to your bed. Keep in mind that this may change sligthly even if you use the Quick Snap on your bed. Thus, you may have to adapt it after remount.
+
+You will find your values by firing the laser on e.g. 1% while the head is close enough to the bed (see z value).
+Move your laser pointing to the left front corner of your bed. Afterwards transfer the values from your display to the startcode
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/f145e245-cd3e-4d90-8c1b-01595a610d34)
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/05a6aa33-c27a-4c67-ba26-8a05fd5dabec)
+
+`; IMPORTANT, this is the offset you found following my laser guide!
+G0 X2 Y0 F6000
+; this is my adjustment which points to my laser bed at left front corner
+G0 X-21 Y-17 F6000`
+
 
 ## Simulation Time
 
@@ -93,19 +112,23 @@ It is not defined by any gCode and must be set there on demand!!!!
 **Note:**
 > Highlighted options are highly recommended. Whereas others like "Optimize Z moves" or "Auto-home on start-up" are up to you!
 
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
 
-## Device Settings SnapMaker 10W
+As a result, the activation of the laser offset is recommended for 20W/40W.
+
+
+## Device Offset Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
 
 ## Device Settings SnapMaker 20W
 The offset needs to be set:
 20W：X0 Y15.1
 
-## Device Settings SnapMaker 40W
+## Device Offset Settings SnapMaker 40W
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
 
-## Device Settings Marlin 40W
+## Device Offset Settings Marlin 40W
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
 
 # Material Libraries
