@@ -65,14 +65,27 @@ Uncomment corresponding your modules and type YOUR OWN Z Value after calibration
 **Warning:**
 > Taking over the Z value without verification may lead to harm seriously your laser, rails or bed!!!
 
+**Warning:**
+Always keep in mind to have nothing on the left rear corner of your bed. Else you should not use this start code! Define another device and follow the guide how to use your lasers from SnapMaker itself!!!
+
+Therefore, I have written following into the code:
+
+`; !!! Attention: Keep the left rear corner free of any height obstacles 
+;                in a reactangular area of 3cm x 7cm (to left edge x to rear edge)
+;                Btw, this area depends on your own module and the manner of fixation (measure and assert yourself!)`
+
+And here is the reason why and how to adapt this area for your own/ other modules:
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/d29a2437-26a6-4cea-ba74-608d42ddfa20)
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/9bf81529-b114-4b89-a7ae-c2810335d4b6)
+
+
 ## Required changes on StartCode
 
 ### Z Values
-See above.
-
-### XY Values
 As mentioned previously, you are urge to adapt the StartCode. Z Value for instance is depending on how you have mount your laser module and also on the type of your module (10W, 40W, ...).
 
+### XY Values
 Besides that you have to adapt X and Y corresponding to your bed. Keep in mind that this may change sligthly even if you use the Quick Snap on your bed. Thus, you may have to adapt it after remount.
 
 You will find your values by firing the laser on e.g. 1% while the head is close enough to the bed (see z value).
