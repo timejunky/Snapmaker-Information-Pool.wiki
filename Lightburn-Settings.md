@@ -105,13 +105,13 @@ Afterwards transfer the values from your display to the startcode.
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2dfebbdd-a6bd-4419-b186-d69bce50b30d)
 
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b3c3eaeb-36a5-43dc-98f3-464a8f1dc0d6)
 
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/dd8d2f07-8792-4061-b9dd-5675e6949932)
 
 `; IMPORTANT, this is the offset you found following my laser guide!
 G0 X2 Y0 F6000
 ; this is my adjustment which points to my laser bed at left front corner
-G0 X-21 Y-17 F6000`
+G0 X-21,6 Y-10 F6000`
 
 ## Simulation Time
 
