@@ -94,15 +94,19 @@ All parts were already in my SnapMaker set. Take a closer look at it.
 As mentioned previously, you are urge to adapt the StartCode. Z Value for instance is depending on how you have mount your laser module and also on the type of your module (10W, 40W, ...).
 
 ### XY Values
+
 Besides that you have to adapt X and Y corresponding to your bed. Keep in mind that this may change sligthly even if you use the Quick Snap on your bed. Thus, you may have to adapt it after remount.
+
+**Attention: This section below is a draft, as I have no time at the moment to make a better and more apparent explanation.**
 
 You will find your values by activating your crosshair pointer (see https://github.com/timejunky/Snapmaker-Information-Pool/wiki/Macros).
 Move your crosshair pointing to the left front corner of your bed.
 Afterwards transfer the values from your display to the startcode.
 
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2dfebbdd-a6bd-4419-b186-d69bce50b30d)
 
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/f145e245-cd3e-4d90-8c1b-01595a610d34)
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/05a6aa33-c27a-4c67-ba26-8a05fd5dabec)
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/b3c3eaeb-36a5-43dc-98f3-464a8f1dc0d6)
+
 
 `; IMPORTANT, this is the offset you found following my laser guide!
 G0 X2 Y0 F6000
@@ -136,12 +140,12 @@ It is not defined by any gCode and must be set there on demand!!!!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
 
-As it is display, there is a difference between the laser pointer and the crosshair pointer. The difference is compensated by "Laser Offset" (circled with cyan on image)
+As it is display, there is a difference between the laser pointer and the crosshair pointer. The difference is compensated by "Laser Offset" (circled with cyan on image).
 
 As a result, the correct setting of the laser offset is recommended for 20W/40W.
-I have lasered a small quadrate 2x2mm at the position 20x20 and verified with a ruler on a paper.
-Keep in mind that your y may be different. e.g. screws instead of quick snap bracket on laser = -10mm??? (Let me know).
 
+Hint: I have lasered a small quadrate 2x2mm at the position 20x20 and verified with a ruler on a paper. Hereafter, I have adjusted the values.
+Keep in mind that your y may be different. e.g. screws instead of quick snap bracket on laser = -10mm??? (Let me know).
 
 ## Device Offset Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
@@ -161,6 +165,7 @@ But I have chosen another way to mount my module, so I use those values:
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/9f96d665-aa88-4be9-b35d-d32b3edfed01)
 
 `x: -24, y:2`
+
 
 # Material Libraries
 
