@@ -44,7 +44,7 @@ There are many guides in the internet.
 e.g. use this guide for your z-value https://wiki.snapmaker.com/general/manual/adjust_laser_height_using_lightburn
 In the end of the calibration you will have a z value on the left of your SnapMaker 2.0`s display and 0 on the right.
 
-If you have done this steps already, and your module is somehow fixed in the high, you can directly read the z value by stepping down to 0 of the right z  value.
+If you have done this steps already, and your module is somehow fixed in the hight, you can directly read the z value by stepping down to 0 of the right z  value.
 
 As a result, this guide is only a synopsis of my way!
 
@@ -52,8 +52,7 @@ As a result, this guide is only a synopsis of my way!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/f24a452b-9a37-44dc-9088-007f29ba08ac)
 
-Choose yourself, which one you want. The difference is currently the option "inline". Search for "inline laser SnapMaker LightBurn" for a good decision.
-
+After the recent update, only the Marlin driver works for me :( I had no time to look for the difference made by SnapMaker.
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/be77bbf7-3b28-4af5-8fb9-b37b3c720e7f)
 
@@ -79,6 +78,15 @@ And here is the reason why and how to adapt this area for your own/ other module
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/d29a2437-26a6-4cea-ba74-608d42ddfa20)
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/9bf81529-b114-4b89-a7ae-c2810335d4b6)
 
+BUT this depends also on the way you have mount your module.
+
+This image shows, how I did it. I have used 2 short screws to fix the height.
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/9e94fb4e-31d4-49a0-88d0-cc0e1fd738b6)
+
+All parts were already in my SnapMaker set. Take a closer look at it.
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/81a56dda-7a6a-44f4-a434-a287e824bf8d)
+
 
 ## Required changes on StartCode
 
@@ -88,8 +96,10 @@ As mentioned previously, you are urge to adapt the StartCode. Z Value for instan
 ### XY Values
 Besides that you have to adapt X and Y corresponding to your bed. Keep in mind that this may change sligthly even if you use the Quick Snap on your bed. Thus, you may have to adapt it after remount.
 
-You will find your values by firing the laser on e.g. 1% while the head is close enough to the bed (see z value).
-Move your laser pointing to the left front corner of your bed. Afterwards transfer the values from your display to the startcode
+You will find your values by activating your crosshair pointer (see https://github.com/timejunky/Snapmaker-Information-Pool/wiki/Macros).
+Move your crosshair pointing to the left front corner of your bed.
+Afterwards transfer the values from your display to the startcode.
+
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/f145e245-cd3e-4d90-8c1b-01595a610d34)
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/05a6aa33-c27a-4c67-ba26-8a05fd5dabec)
@@ -98,7 +108,6 @@ Move your laser pointing to the left front corner of your bed. Afterwards transf
 G0 X2 Y0 F6000
 ; this is my adjustment which points to my laser bed at left front corner
 G0 X-21 Y-17 F6000`
-
 
 ## Simulation Time
 
@@ -117,9 +126,9 @@ Anyway, the time is still very different.
 
 The mentioned offset is specific to the used laser module.
 
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/c117dd97-cc32-4c23-a126-84bd948e1dbe)
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/e96f6aa0-7af1-4ddc-9be7-81887a0c977c)
 
-You have to put correct offset values into the **circled green area**.
+You have to put correct offset values into the **circled cyan area**.
 It is not defined by any gCode and must be set there on demand!!!!
 
 **Note:**
@@ -127,22 +136,31 @@ It is not defined by any gCode and must be set there on demand!!!!
 
 ![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/2036869f-557f-408d-977d-606e7f6d63cd)
 
-As a result, the activation of the laser offset is recommended for 20W/40W.
+As it is display, there is a difference between the laser pointer and the crosshair pointer. The difference is compensated by "Laser Offset" (circled with cyan on image)
+
+As a result, the correct setting of the laser offset is recommended for 20W/40W.
+I have lasered a small quadrate 2x2mm at the position 20x20 and verified with a ruler on a paper.
+Keep in mind that your y may be different. e.g. screws instead of quick snap bracket on laser = -10mm??? (Let me know).
 
 
 ## Device Offset Settings SnapMaker 10W
 The offset needs to be set X0 Y0 as it has an internal camera.
 
 ## Device Settings SnapMaker 20W
-The offset needs to be set:
+The offset needs to be set.
+Those values were told to me. Please let me know, if it works! I do not have the 20W module.
 20W：X0 Y15.1
 
-## Device Offset Settings SnapMaker 40W
-
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/a8c39b1a-5050-432c-ba33-c9b52f0642db)
-
 ## Device Offset Settings Marlin 40W
-![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/677d0d0e-315d-4241-bf31-6d547133e39c)
+Off set recommended by SnapMaker
+
+ `x: -21,6 y:0`
+
+But I have chosen another way to mount my module, so I use those values:
+
+![image](https://github.com/timejunky/Snapmaker-Information-Pool/assets/57675270/9f96d665-aa88-4be9-b35d-d32b3edfed01)
+
+`x: -24, y:2`
 
 # Material Libraries
 
