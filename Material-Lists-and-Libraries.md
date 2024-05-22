@@ -1,6 +1,17 @@
 # General
 Have a look in Luban at first.
 
+| Laser Module  | 20w | 40W | 10W|
+| ------------- | ------------- | ------------- | ------------- |
+| Laser Spot Dimension  | 0.08 x  0.1 | 0.1 x  0.15 | 0.05 x  0.2 |
+| Air Assist | Y  | Y | N |
+| Camera Capture | N | N | Y |
+
+| SM | A350/ A350T/ F350 | A250/ A250T/ F250 | Artisan | RAY |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Work Area | 230 mm x 250 mm | 320 mm x 350 mm | 400 mm x 400 mm| |
+
+
 # Materials not to laser!!!
 Very important!
 https://cpl.org/wp-content/uploads/NEVER-CUT-THESE-MATERIALS.pdf
