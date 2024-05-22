@@ -44,6 +44,7 @@ A donation would be also if you provide your own library for Snapmaker 2.0 or Ra
 * https://support.snapmaker.com/hc/en-us/articles/4417392416919-3-Material-Library
 * Engraving Guide for Stainless Steel by Snapmaker (English) https://support.snapmaker.com/hc/en-us/articles/22422547811351-Color-Laser-Marking-on-Stainless-Steel-Using-the-Snapmaker-Ray-40W-Laser-Module-Part-1
 * Engraving Guide for Stainless Steel (German) https://www.materialmagazin.com/index.php/staehle/glueh-und-anlassfarben
+* Some Cutting Parameters from 3DMart https://3dmart.com.tw/en/shop/snapmaker-20w-40w-laser-module-with-air-assist%20400%20mm%20x%20400%20mm
 
 # The Definitive Guide to Laser Engraving and Cutting with the 200mW and 1600mW Laser Module
 https://support.snapmaker.com/hc/en-us/articles/360019025954-The-Definitive-Guide-to-Laser-Engraving-and-Cutting-with-the-200mW-and-1600mW-Laser-Module
