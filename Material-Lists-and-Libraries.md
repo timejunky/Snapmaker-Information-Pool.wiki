@@ -1,8 +1,10 @@
 # General
 Have a look in Luban at first.
 
-| Laser Module  | 20w | 40W | 10W|
+| Laser Module Output Power | 20w | 40W | 10W|
 | ------------- | ------------- | ------------- | ------------- |
+| Laser Electric Power | 65W | 125W | |
+| Laser Type | 450 - 460nm Semi-conductor | 450 - 460nm Semi-conductor ||
 | Laser Spot Dimension  | 0.08 x  0.1 | 0.1 x  0.15 | 0.05 x  0.2 |
 | Air Assist | Y  | Y | N |
 | Camera Capture | N | N | Y |
