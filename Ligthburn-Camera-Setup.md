@@ -1,4 +1,11 @@
-Atm, I am using the Mintion LaserEngraver.
+`Attention:`
+
+Atm, I am using the Mintion LaserEngraver. BUT the wifi control works only with the GRBL driver not with the Gcode versions. As a result, you have to send G28 over the console. Home over Lightburn will only work if you connect with USB and the gCode drivers!
+
+If this not disturbing you, then go ahead! Btw, Mintion is informed alread... They are working to solve this issues.
+
+
+***
 
 Advantage, I got fully control over my laser without connecting any additional cables. Furthermore, I could control outside house which I would rather not except for engraving tiles.
 
