@@ -16,6 +16,9 @@
 
 # Fire Sensor
 
+**Attention:** I do not recommend disabling the fire sensor! Instead, block the case side of the window by covering it with something like cardboard.
+Minimize its sensibility to a value which does not trigger easily
+
 > Set flame detector sensitivity (can also be set on the screen in Luban)
 > M2002 T5 PXX
 > The parameter carried after P, if the value is in the range of 0-4095, the larger the value, the more sensitive it is. To disable the flame detector, enter a value greater than 4095, such as 4096.
